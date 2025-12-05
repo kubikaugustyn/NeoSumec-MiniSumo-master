@@ -1,0 +1,4 @@
+[submodule "NeoSumec-MiniSumo-FW"]
+    path = NeoSumec-MiniSumo-FW
+    url = https://github.com/kubikaugustyn/NeoSumec-MiniSumo-FW/
+    branch = main
